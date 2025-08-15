@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автосалон</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .cars {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .car {
+            background: white;
+            margin: 15px;
+            padding: 15px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .car img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .car h3 {
+            margin: 10px 0 5px;
+        }
+
+        .car p {
+            margin: 0 0 10px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        form input, form textarea, form button {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        form button {
+            background: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #0056b3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Добро пожаловать в наш автосалон 🚗</h1>
+    <p>Выберите автомобиль и оставьте заявку на консультацию</p>
+</header>
+
+<section class="cars">
+    <div class="car">
+        <img src="https://via.placeholder.com/300x200?text=Car+1" alt="Car 1">
+        <h3>Tesla Model S</h3>
+        <p>Электромобиль, 1000 км на одном заряде, 0-100 км/ч за 3.1 сек.</p>
+    </div>
+    <div class="car">
+        <img src="https://via.placeholder.com/300x200?text=Car+2" alt="Car 2">
+        <h3>BMW X5</h3>
+        <p>Полный привод, мощность 400 л.с., просторный салон.</p>
+    </div>
+    <div class="car">
+        <img src="https://via.placeholder.com/300x200?text=Car+3" alt="Car 3">
+        <h3>Audi A6</h3>
+        <p>Комфортный седан, 250 л.с., современная мультимедиа система.</p>
+    </div>
+</section>
+
+<form id="contactForm">
+    <h2>Оставьте заявку</h2>
+    <input type="text" id="name" placeholder="Ваше имя" required>
+    <input type="email" id="email" placeholder="Ваш e-mail" required>
+    <textarea id="message" rows="4" placeholder="Ваше сообщение" required></textarea>
+    <button type="submit">Отправить</button>
+</form>
+
+<footer>
+    © 2025 Автосалон. Все права защищены.
+</footer>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+        e.preventDefault();
+        alert('Спасибо! Мы свяжемся с вами в ближайшее время.');
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
